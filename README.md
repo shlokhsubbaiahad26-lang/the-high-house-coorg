@@ -1,14 +1,18 @@
-# Welcome to your Lovable project
+# The High House Coorg
+
+Build this website exactly per the attached brief (full text below).
+
+Project Overview:Build a warm, serene, and inviting luxury-boutique website for The High House Homestay, an exclusive private 4-bedroom coffee estate villa located in Karugunda, Madikeri (Coorg / Kodagu), Karnataka. Unlike standard room-by-room homestays, The High House is rented exclusively to one group at a time (up to 13 guests), making it the ultimate private sanctuary for families, reunions, and friend groups.   Design & Aesthetic Direction:Color Palette: Deep forest green (#1B3B2B), warm roasted coffee brown (#3E2723), soft warm cream (#FAF7F2) for backgrounds, and muted terracotta/gold (#C87D55) for primary buttons and badges.Typography: Editorial serif (Playfair Display or Cormorant Garamond) for headings paired with clean, modern sans-serif (Plus Jakarta Sans or Inter) for body text.Vibe: Minimalist, nature-immersive, and warm—evoking misty Coorg mornings, flowing curtains, spacious verandas, and lush highland coffee estates. Use subtle scroll animations, 12px rounded corners, and generous whitespace.   Page Structure & Sections:Sticky Navigation Bar:Left: The High House Homestay (with subtle subtext: Karugunda • Madikeri, Coorg).Center Links: The Villa, Bedrooms, Grounds & Activities, Coorgi Dining, Reviews, Location.Right CTA: "Check Villa Availability" button + a subtle "4.98★ Superhost" trust badge.Hero Section:Full-bleed atmospheric photo of a misty coffee-estate bungalow surrounded by green highlands at sunrise with a dark gradient overlay.Top Pill Badge: "Exclusive Whole-Villa Stay • Up to 13 Guests • 18 km from Madikeri"   Headline: "Your private hilltop sanctuary in the heart of Coorg."Subheadline: "Set on half an acre of private grounds amid lush coffee estates in Karugunda—rented exclusively to one group at a time for complete privacy."   Floating Quick-Inquiry Bar at the bottom: Check-in Date, Check-out Date, Group Size (1–13 Guests), and "Check Availability" CTA.The Villa & Private Grounds (About Section):Asymmetric two-column layout: storytelling copy on the left, overlapping vertical images of the villa exterior, veranda, and misty valley views on the right.Highlight the minimalist decor, sunlit terrace, spacious living/common areas, and 0.5-acre private outdoor premises.   Include 4 key highlight badges:100% Private Whole-Villa Booking (No Shared Spaces)   0.5-Acre Grounds with Football,Badminton & Cricket Courts   Dedicated Caretaker & On-Site Chef25-Min Scenic Drive from Madikeri Town   Sleeping Arrangements (4 Spacious Bedrooms — 13 Guests):Since the villa is booked as a whole unit, present a clean 4-card breakdown showing how large groups sleep comfortably:Bedroom 1: 2 Double Beds • En-suite Bathroom • Estate ViewBedroom 2: 1 Queen Bed + 1 Single Bed • En-suite Bathroom • Balcony AccessBedroom 3: 2 Double Beds • En-suite Bathroom • Garden ViewBedroom 4: Spacious Group Suite • En-suite Bathroom • Mountain Breeze   Include a "Whole-Villa Amenities" bar below: 4 Attached Bathrooms, High-Speed Wi-Fi, Stocked Kitchen (Microwave, Toaster, Stove), Cable TV, Veranda & Terrace, Free On-Site Parking.   Grounds, Bonfires & Nearby Coorg Experiences:4-card visual grid highlighting both on-property fun and nearby landmarks:Outdoor Sports & Lawn Games: Private half-acre grounds featuring football and cricket areas.   Evening Bonfire & BBQ Nights: Cozy outdoor gatherings under starlit Coorg skies (available on prior request).Coffee Estate Walks: Morning strolls through surrounding shade-grown coffee and pepper plantations.Explore Madikeri & Talakaveri: Easy access to Talakaveri, Bhagamandala, Raja's Seat, Abbey Falls, and Tadiandamol Peak.   Authentic Home-Cooked Kodava Dining:Two-column showcase celebrating the in-house culinary experience (praised repeatedly by guests).Highlight set-menu spreads of authentic Coorg cuisine (Breakfast, Lunch & Dinner arranged with prior notice) featuring traditional Kodava delicacies, local desserts, and estate filter coffee.   Verified Guest Love (Social Proof Section):Prominent rating banner: 4.98 / 5 on Airbnb (Top 5% Guest Favourite) • 4.9 / 5 Across 280+ Web Reviews.   Clean 3-card testimonial grid featuring real highlights from past guests praising the spotless villa, peaceful plantation setting, warm assistance from host Darshan, and attentive care & delicious cooking from caretaker Sampath.   Location, Distances & House Rules:Split layout:Left (Getting Here): Karugunda Village, Talakaveri–Bhagamandala Road, 18 km from Madikeri town. Include driving times from Bengaluru (~5.5 hrs), Mysuru (~2.5 hrs), Mangaluru Airport (~3.5 hrs), and Kannur Airport (~2.5 hrs).Right (Good to Know / House Policies): Check-in: 2:00 PM | Check-out: 11:00 AM | Whole-villa group bookings (up to 13 guests) | Meals & bonfire arranged with prior notice | No pets allowed.Direct Group Booking Inquiry & Footer:Interactive "Inquire for Your Dates" form (Full Name, WhatsApp Number, Check-in & Check-out Dates, Number of Guests, Meal Preference, Notes) with instant confirmation state.Floating "Chat on WhatsApp" button in the bottom-right corner pre-filled with: "Hi Darshan! I'd like to check availability for The High House Homestay in Karugunda, Coorg."Footer with The High House Homestay details, Karugunda / Madikeri address, direct phone numbers (+91 91482 89637 / +91 94480 05639), and links to view your Airbnb listing.
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/7f848374-3660-4aec-8b7d-0a6fd141dc7e).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +24,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
