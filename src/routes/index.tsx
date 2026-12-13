@@ -5,7 +5,7 @@ import {
   Bath, BedDouble, Car, CheckCircle2, Clock, Coffee, Flame, MapPin, Mountain, Phone,
   ShieldCheck, Star, Trees, Tv, Users, UtensilsCrossed, Wifi, MessageCircle, Menu, X,
 } from "lucide-react";
-import hero from "@/assets/hero.jpg.asset.json";
+import hero from "@/assets/villa-exterior.png.asset.json";
 import veranda from "@/assets/veranda.jpg.asset.json";
 import valley from "@/assets/valley.jpg.asset.json";
 import bedroom from "@/assets/bedroom.jpg.asset.json";
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "The High House Homestay — Private Coffee Estate Villa in Coorg" },
-      { name: "description", content: "An exclusive 4-bedroom hilltop villa in Karugunda, Madikeri, rented to one group at a time — up to 13 guests, private grounds, home-cooked Kodava meals." },
+      { name: "description", content: "An exclusive 4-bedroom hilltop villa in Karugunda, Madikeri, rented to one group at a time — up to 13 guests, private grounds and home-cooked meals, including Kodava specialties." },
       { property: "og:title", content: "The High House Homestay — Karugunda, Coorg" },
       { property: "og:description", content: "Your private hilltop sanctuary in the heart of Coorg. Whole-villa stays for up to 13 guests." },
       { property: "og:type", content: "website" },
@@ -113,7 +113,7 @@ function Hero() {
   };
   return (
     <section id="top" className="relative flex min-h-[92vh] flex-col justify-end overflow-hidden">
-      <img src={hero.url} alt="Misty coffee-estate bungalow on a Coorg hilltop at sunrise" fetchPriority="high" className="absolute inset-0 size-full object-cover" />
+      <img src={hero.url} alt="The High House Homestay villa with its driveway and lush gardens in Coorg" width={860} height={562} fetchPriority="high" className="absolute inset-0 size-full object-cover" />
       <div className="absolute inset-0 bg-linear-to-b from-coffee/50 via-coffee/30 to-forest/90" />
       <div className="relative mx-auto w-full max-w-7xl px-5 pb-10 pt-32">
         <span className="inline-block rounded-full border border-cream/30 bg-cream/10 px-4 py-1.5 text-xs font-medium text-cream backdrop-blur">
@@ -173,12 +173,12 @@ function About() {
 
 function Bedrooms() {
   const rooms = [
-    ["Bedroom 1", "2 Double Beds", "Estate View"],
-    ["Bedroom 2", "1 Queen Bed + 1 Single Bed", "Balcony Access"],
-    ["Bedroom 3", "2 Double Beds", "Garden View"],
-    ["Bedroom 4", "Spacious Group Suite", "Mountain Breeze"],
+    ["Bedroom 1", "2 Double Beds", "Estate View", "En-suite Bathroom"],
+    ["Bedroom 2", "1 Queen Bed + 1 Single Bed", "Balcony Access", "En-suite Bathroom"],
+    ["Bedroom 3", "2 Double Beds", "Garden View", "En-suite Bathroom"],
+    ["Bedroom 4", "Spacious Group Suite", "Mountain Breeze", "No Attached Bathroom"],
   ];
-  const am = [[Bath, "4 Attached Bathrooms"], [Wifi, "High-Speed Wi-Fi"], [UtensilsCrossed, "Stocked Kitchen (Microwave, Toaster, Stove)"], [Tv, "Cable TV"], [Mountain, "Veranda & Terrace"], [Car, "Free On-Site Parking"]] as const;
+  const am = [[Bath, "3 Bedrooms with Attached Bathrooms"], [Wifi, "High-Speed Wi-Fi"], [UtensilsCrossed, "Stocked Kitchen (Microwave, Toaster, Stove)"], [Tv, "Cable TV"], [Mountain, "Veranda & Terrace"], [Car, "Free On-Site Parking"]] as const;
   return (
     <section id="bedrooms" className="bg-secondary py-28">
       <div className="mx-auto max-w-7xl px-5">
@@ -187,11 +187,11 @@ function Bedrooms() {
           <img src={bedroom.url} alt="Serene bedroom with estate view" loading="lazy" className="h-56 w-full rounded-xl object-cover" />
         </div>
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {rooms.map(([n, b, v]) => (
+          {rooms.map(([n, b, v, bathroom]) => (
             <div key={n} className="reveal rounded-xl bg-card p-6 shadow-sm">
               <BedDouble className="size-7 text-primary" />
               <h3 className="mt-4 text-2xl text-forest">{n}</h3>
-              <ul className="mt-3 space-y-1.5 text-sm text-muted-foreground"><li>{b}</li><li>En-suite Bathroom</li><li>{v}</li></ul>
+              <ul className="mt-3 space-y-1.5 text-sm text-muted-foreground"><li>{b}</li><li>{bathroom}</li><li>{v}</li></ul>
             </div>
           ))}
         </div>
@@ -235,7 +235,8 @@ function Dining() {
         <div className="reveal">
           <Eyebrow light>Authentic Home-Cooked Kodava Dining</Eyebrow>
           <h2 className="text-4xl leading-tight md:text-5xl">The meals guests talk about long after they leave.</h2>
-          <p className="mt-6 text-lg leading-relaxed text-cream/80">Our in-house cook prepares generous set-menu spreads of real Coorg food—the kind made in Kodava homes, with spices and produce from the hills around you.</p>
+          <p className="mt-6 text-lg leading-relaxed text-cream/80">Our in-house cook prepares generous spreads of real Coorg food—the kind made in Kodava homes, with spices and produce from the hills around you.</p>
+          <p className="mt-4 text-lg leading-relaxed text-cream/80">The menu isn't limited to Coorg cuisine—all kinds of food can be cooked for your group. Share your favourite dishes and meal preferences with Darshan in advance.</p>
           <ul className="mt-8 space-y-4">
             {[["Breakfast, Lunch & Dinner", "Arranged with prior notice for your whole group"], ["Traditional Kodava delicacies", "Pandi curry, akki roti, kadambuttu, noolputtu and more"], ["Local desserts & estate filter coffee", "Brewed fresh, every morning"]].map(([t, d]) => (
               <li key={t} className="flex gap-3"><Coffee className="mt-1 size-5 shrink-0 text-terracotta" /><div><p className="font-medium">{t}</p><p className="text-sm text-cream/70">{d}</p></div></li>
@@ -311,7 +312,7 @@ const schema = z.object({
 }).refine((v) => v.co > v.ci, { message: "Check-out must be after check-in", path: ["co"] });
 
 function Inquiry() {
-  const [f, setF] = useState({ name: "", phone: "", ci: "", co: "", guests: "8", meal: "All meals (Kodava set menu)", notes: "" });
+  const [f, setF] = useState({ name: "", phone: "", ci: "", co: "", guests: "8", meal: "All meals", notes: "" });
   const [err, setErr] = useState<Record<string, string>>({});
   const [done, setDone] = useState<string | null>(null);
   useEffect(() => {
@@ -346,8 +347,8 @@ function Inquiry() {
             <F l="Check-in Date" e={err["ci"]}><input className="inp" type="date" value={f.ci} onChange={set("ci")} /></F>
             <F l="Check-out Date" e={err["co"]}><input className="inp" type="date" value={f.co} onChange={set("co")} /></F>
             <F l="Number of Guests"><select className="inp" value={f.guests} onChange={set("guests")}>{Array.from({ length: 13 }, (_, i) => <option key={i} value={i + 1}>{i + 1}</option>)}</select></F>
-            <F l="Meal Preference"><select className="inp" value={f.meal} onChange={set("meal")}>{["All meals (Kodava set menu)", "Breakfast only", "Breakfast & dinner", "Vegetarian", "No meals"].map((m) => <option key={m}>{m}</option>)}</select></F>
-            <div className="sm:col-span-2"><F l="Notes"><textarea className="inp min-h-28" value={f.notes} onChange={set("notes")} maxLength={1000} placeholder="Occasion, bonfire/BBQ request, arrival time…" /></F></div>
+            <F l="Meal Preference"><select className="inp" value={f.meal} onChange={set("meal")}>{["All meals", "Coorg / Kodava specialties", "Breakfast only", "Breakfast & dinner", "Vegetarian", "Other food preferences (add in Notes)", "No meals"].map((m) => <option key={m}>{m}</option>)}</select></F>
+            <div className="sm:col-span-2"><F l="Notes"><textarea className="inp min-h-28" value={f.notes} onChange={set("notes")} maxLength={1000} placeholder="Favourite dishes, dietary preferences, occasion, bonfire/BBQ request, arrival time…" /></F></div>
             <button className="rounded-xl bg-primary px-6 py-3.5 font-medium text-primary-foreground hover:opacity-90 sm:col-span-2"><Users className="mr-2 inline size-4" />Send Inquiry</button>
           </form>
         )}
