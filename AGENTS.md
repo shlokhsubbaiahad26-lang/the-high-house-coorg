@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Inquiry form hands off to WhatsApp (prefilled) instead of storing submissions; no backend yet.
+- Brand colors live as forest/coffee/cream/terracotta tokens in src/styles.css.
